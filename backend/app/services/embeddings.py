@@ -1,27 +1,25 @@
-from sentence_transformers import SentenceTransformer
+from fastembed import TextEmbedding
 
-MODEL_NAME = "all-MiniLM-L6-v2"
+MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
-model = SentenceTransformer(MODEL_NAME)
+model = TextEmbedding(
+    model_name=MODEL_NAME,
+    threads=1
+)
 
 
 def generate_embeddings(chunks):
     texts = [chunk["text"] for chunk in chunks]
 
-    embeddings = model.encode(
+    embeddings = model.embed(
         texts,
-        batch_size=32,
-        show_progress_bar=True,
-        normalize_embeddings=True
+        batch_size=8
     )
 
-    return embeddings.tolist()
+    return [embedding.tolist() for embedding in embeddings]
 
 
 def generate_query_embedding(query):
-    embedding = model.encode(
-        query,
-        normalize_embeddings=True
-    )
+    embedding = next(model.embed([query]))
 
     return embedding.tolist()

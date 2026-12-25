@@ -1,13 +1,13 @@
 {
     "summary": {
         "total_tests": 11,
-        "passed": 11,
+        "passed": 10,
         "failed": 0,
-        "errors": 0,
-        "automated_pass_rate_percent": 100.0,
-        "evaluated_answerable_tests": 9,
+        "errors": 1,
+        "automated_pass_rate_percent": 90.91,
+        "evaluated_answerable_tests": 8,
         "source_hit_rate_at_k": 1.0,
-        "source_precision_at_k": 0.9444,
+        "source_precision_at_k": 0.9375,
         "source_level_mrr": 1.0,
         "citation_document_match_rate": 1.0,
         "top_k": 4
@@ -36,8 +36,8 @@
                 {
                     "text": "• Senior Citizen Rate Advantage: Senior citizen depositors aged 60 years and above are entitled to an additional interest rate of **0.50%\np.a.** across all deposit tenures.\nSection 2: Premature Liquidation and Penalties\n• Premature Withdrawal Permitted: Customers may break or liquidate their Fixed Deposit at any time through the FinBase App.\n• Premature Penalty: A penalty of **1.00%** is deducted from the contracted interest rate applicable for the period the FD actually\nremained open.\n• 7-Day Minimum Holding Rule: If a Fixed Deposit is closed prematurely within 7 days from the booking date, **zero interest** is payable\nunder RBI regulations.",
                     "metadata": {
-                        "sections": "Section 2: Premature Liquidation and Penalties | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H | Section 4: FinBase Wealth — Mutual Funds & SIP | Section 5: FinBase Wealth — 24K Digital Gold and Silver | Section 6: Wealth Portfolio Risk & Asset Management Standards 6",
                         "page": 2,
+                        "sections": "Section 2: Premature Liquidation and Penalties | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H | Section 4: FinBase Wealth — Mutual Funds & SIP | Section 5: FinBase Wealth — 24K Digital Gold and Silver | Section 6: Wealth Portfolio Risk & Asset Management Standards 6",
                         "source": "sample_1.pdf",
                         "chunk_index": 1,
                         "category": "fixed_deposits_wealth"
@@ -49,11 +49,11 @@
                 {
                     "text": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nFinBase offers digital Fixed Deposits starting with a minimum deposit of INR 1,000 up to INR 50,00,000 per booking:\nTenure Bucket\nRegular Customer Rate (p.a.)\nSenior Citizen Rate (60+ yrs)\nCompounding Frequency\n7 days to 180 days\n5.50% p.a.\n6.00% p.a.\nAt Maturity\n181 days to 364 days\n6.25% p.a.\n6.75% p.a.\nQuarterly Compounded\n1 year to less than 2 years\n7.50% p.a.\n8.00% p.a.\nQuarterly Compounded\n2 years to 3 years\n7.25% p.a.\n7.75% p.a.\nQuarterly Compounded\n3 years to 5 years\n7.00% p.a.\n7.50% p.a.\nQuarterly Compounded",
                     "metadata": {
-                        "category": "fixed_deposits_wealth",
                         "page": 1,
-                        "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
                         "source": "sample_1.pdf",
-                        "chunk_index": 2
+                        "category": "fixed_deposits_wealth",
+                        "chunk_index": 2,
+                        "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage"
                     },
                     "similarity": 0.5492,
                     "keyword_score": 1.0,
@@ -62,10 +62,10 @@
                 {
                     "text": "• No write-offs, settlements, or restructured loan flags on record within the last 36 months.\n• Total existing Fixed Obligation to Income Ratio (FOIR) must not exceed 55% including the proposed FinBase EMI.\nSection 3: Loan Quantums, Slabs, and Tenure Options\nFinBase offers personal loan facilities structured into standardized quantum bands based on verified income and risk scoring:\nLoan Slab Code\nMinimum Amount\nMaximum Amount\nPermitted Tenures (Months)\nTarget Segment\nPL-MICRO\nINR 50,000\nINR 1,50,000\n12, 18, 24\nFirst-time Borrowers\nPL-CORE\nINR 1,50,001\nINR 5,00,000\n12, 24, 36, 48\nMid-income Salaried\nPL-PRIME\nINR 5,00,001\nINR 10,00,000\n24, 36, 48, 60\nHigh-income Salaried\nPL-EXECUTIVE",
                     "metadata": {
-                        "chunk_index": 3,
-                        "source": "sample_5.pdf",
-                        "page": 2,
                         "category": "personal_loans",
+                        "chunk_index": 3,
+                        "page": 2,
+                        "source": "sample_5.pdf",
                         "sections": "Section 3: Loan Quantums, Slabs, and Tenure Options | Section 4: Interest Rate Mechanics & Processing Fees | Section 5: Repayment, EMI Mandate, and Default Penalties"
                     },
                     "similarity": 0.4479,
@@ -75,11 +75,11 @@
                 {
                     "text": "SAV-OPS-2003\nContactless Tap\nINR 5,00,0\nINR 25,000\nFree\nSAV-OPS-2004\nCash Deposit Partner\nINR 50,000\nINR 2,00,000\nINR 50 per transaction\nSection 21: Master Schedule of Savings Account Charges\nBanking Service\nStandard Charge\nNotes\nMinimum Average Balance (MAB) Non-maintenance\nINR 0 (Zero)\nNo penalty forever\nVirtual Platinum Debit Card\nINR 0 (Free)\nGenerated instantly in-app\nPhysical Debit Card Issuance\nINR 199 + GST\nOne-time courier & personalization\nPhysical Debit Card Annual Fee\nINR 199 + GST\nBilled on card anniversary\nFree ATM Withdrawals (Partner)\n5 per month\nFree of cost\nSubsequent ATM Withdrawals\nINR 21 + GST\nPer successful financial transaction\nATM Balance Inquiry beyond free quota",
                     "metadata": {
-                        "source": "sample_4.pdf",
-                        "category": "savings_banking",
-                        "sections": "Section 19: Savings Account Telemetry & Operational Standards 19 | Section 20: Savings Account Telemetry & Operational Standards 20 | Section 21: Master Schedule of Savings Account Charges",
                         "chunk_index": 5,
-                        "page": 8
+                        "sections": "Section 19: Savings Account Telemetry & Operational Standards 19 | Section 20: Savings Account Telemetry & Operational Standards 20 | Section 21: Master Schedule of Savings Account Charges",
+                        "category": "savings_banking",
+                        "page": 8,
+                        "source": "sample_4.pdf"
                     },
                     "similarity": 0.3778,
                     "keyword_score": 0.8,
@@ -103,7 +103,7 @@
             "reciprocal_rank": 1.0,
             "citation_match": true,
             "numerical_match": true,
-            "response_time_seconds": 3.58,
+            "response_time_seconds": 3.21,
             "status": "PASS",
             "manual_review": "PENDING"
         },
@@ -130,11 +130,11 @@
                 {
                     "text": "• Senior Citizen Rate Advantage: Senior citizen depositors aged 60 years and above are entitled to an additional interest rate of **0.50%\np.a.** across all deposit tenures.\nSection 2: Premature Liquidation and Penalties\n• Premature Withdrawal Permitted: Customers may break or liquidate their Fixed Deposit at any time through the FinBase App.\n• Premature Penalty: A penalty of **1.00%** is deducted from the contracted interest rate applicable for the period the FD actually\nremained open.\n• 7-Day Minimum Holding Rule: If a Fixed Deposit is closed prematurely within 7 days from the booking date, **zero interest** is payable\nunder RBI regulations.",
                     "metadata": {
-                        "chunk_index": 1,
-                        "page": 2,
                         "category": "fixed_deposits_wealth",
-                        "source": "sample_1.pdf",
-                        "sections": "Section 2: Premature Liquidation and Penalties | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H | Section 4: FinBase Wealth — Mutual Funds & SIP | Section 5: FinBase Wealth — 24K Digital Gold and Silver | Section 6: Wealth Portfolio Risk & Asset Management Standards 6"
+                        "page": 2,
+                        "sections": "Section 2: Premature Liquidation and Penalties | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H | Section 4: FinBase Wealth — Mutual Funds & SIP | Section 5: FinBase Wealth — 24K Digital Gold and Silver | Section 6: Wealth Portfolio Risk & Asset Management Standards 6",
+                        "chunk_index": 1,
+                        "source": "sample_1.pdf"
                     },
                     "similarity": 0.597,
                     "keyword_score": 0.8333,
@@ -143,11 +143,11 @@
                 {
                     "text": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nFinBase offers digital Fixed Deposits starting with a minimum deposit of INR 1,000 up to INR 50,00,000 per booking:\nTenure Bucket\nRegular Customer Rate (p.a.)\nSenior Citizen Rate (60+ yrs)\nCompounding Frequency\n7 days to 180 days\n5.50% p.a.\n6.00% p.a.\nAt Maturity\n181 days to 364 days\n6.25% p.a.\n6.75% p.a.\nQuarterly Compounded\n1 year to less than 2 years\n7.50% p.a.\n8.00% p.a.\nQuarterly Compounded\n2 years to 3 years\n7.25% p.a.\n7.75% p.a.\nQuarterly Compounded\n3 years to 5 years\n7.00% p.a.\n7.50% p.a.\nQuarterly Compounded",
                     "metadata": {
-                        "source": "sample_1.pdf",
                         "category": "fixed_deposits_wealth",
-                        "page": 1,
+                        "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
                         "chunk_index": 2,
-                        "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage"
+                        "source": "sample_1.pdf",
+                        "page": 1
                     },
                     "similarity": 0.5775,
                     "keyword_score": 0.8333,
@@ -156,11 +156,11 @@
                 {
                     "text": "• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.\n• Verification reference: Form 26AS integration and quarterly statement synchronization.\nQ069: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 69)\nUnder Section 1, the maximum deposit amount per single booking is INR 50,00,000 (50 Lakhs). [Reference Wealth Guidelines: Clause\nWLTH-POL-069].",
                     "metadata": {
-                        "chunk_index": 6,
-                        "category": "fixed_deposits_wealth",
-                        "source": "sample_1.pdf",
                         "page": 19,
-                        "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)"
+                        "source": "sample_1.pdf",
+                        "category": "fixed_deposits_wealth",
+                        "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+                        "chunk_index": 6
                     },
                     "similarity": 0.6626,
                     "keyword_score": 0.5,
@@ -170,10 +170,10 @@
                     "text": "• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.\n• Verification reference: Form 26AS integration and quarterly statement synchronization.\nQ009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)\nUnder Section 1, the maximum deposit amount per single booking is INR 50,00,000 (50 Lakhs). [Reference Wealth Guidelines: Clause\nWLTH-POL-009].",
                     "metadata": {
                         "category": "fixed_deposits_wealth",
-                        "chunk_index": 6,
                         "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+                        "page": 9,
                         "source": "sample_1.pdf",
-                        "page": 9
+                        "chunk_index": 6
                     },
                     "similarity": 0.6595,
                     "keyword_score": 0.5,
@@ -197,7 +197,7 @@
             "reciprocal_rank": 1.0,
             "citation_match": true,
             "numerical_match": true,
-            "response_time_seconds": 1.83,
+            "response_time_seconds": 1.35,
             "status": "PASS",
             "manual_review": "PENDING"
         },
@@ -206,7 +206,7 @@
             "type": "comparison",
             "question": "Compare regular and senior citizen FD interest rates for a one-year deposit.",
             "expected_answer": "Regular customers: 7.50% p.a. Senior citizens: 8.00% p.a.",
-            "actual_answer": "For a 1-year Fixed Deposit (1 year to less than 2 years), the regular customer interest rate is 7.50% p.a., compounded quarterly. Senior citizens aged 60 and above receive an additional 0.50% p.a., earning an effective senior citizen rate of 8.00% p.a., also compounded quarterly.",
+            "actual_answer": "For a one-year Fixed Deposit (1 year to less than 2 years), regular customers receive an interest rate of 7.50% p.a., compounded quarterly. Senior citizens (aged 60 and above) receive an additional 0.50% p.a., earning an effective interest rate of 8.00% p.a., also compounded quarterly.",
             "expected_source": "sample_1.pdf",
             "expected_section": "Fixed Deposit Tenures",
             "expected_conditions": [
@@ -224,10 +224,10 @@
                 {
                     "text": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nFinBase offers digital Fixed Deposits starting with a minimum deposit of INR 1,000 up to INR 50,00,000 per booking:\nTenure Bucket\nRegular Customer Rate (p.a.)\nSenior Citizen Rate (60+ yrs)\nCompounding Frequency\n7 days to 180 days\n5.50% p.a.\n6.00% p.a.\nAt Maturity\n181 days to 364 days\n6.25% p.a.\n6.75% p.a.\nQuarterly Compounded\n1 year to less than 2 years\n7.50% p.a.\n8.00% p.a.\nQuarterly Compounded\n2 years to 3 years\n7.25% p.a.\n7.75% p.a.\nQuarterly Compounded\n3 years to 5 years\n7.00% p.a.\n7.50% p.a.\nQuarterly Compounded",
                     "metadata": {
-                        "chunk_index": 2,
                         "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
-                        "source": "sample_1.pdf",
                         "category": "fixed_deposits_wealth",
+                        "chunk_index": 2,
+                        "source": "sample_1.pdf",
                         "page": 1
                     },
                     "similarity": 0.707,
@@ -238,10 +238,10 @@
                     "text": "• Senior Citizen Rate Advantage: Senior citizen depositors aged 60 years and above are entitled to an additional interest rate of **0.50%\np.a.** across all deposit tenures.\nSection 2: Premature Liquidation and Penalties\n• Premature Withdrawal Permitted: Customers may break or liquidate their Fixed Deposit at any time through the FinBase App.\n• Premature Penalty: A penalty of **1.00%** is deducted from the contracted interest rate applicable for the period the FD actually\nremained open.\n• 7-Day Minimum Holding Rule: If a Fixed Deposit is closed prematurely within 7 days from the booking date, **zero interest** is payable\nunder RBI regulations.",
                     "metadata": {
                         "sections": "Section 2: Premature Liquidation and Penalties | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H | Section 4: FinBase Wealth — Mutual Funds & SIP | Section 5: FinBase Wealth — 24K Digital Gold and Silver | Section 6: Wealth Portfolio Risk & Asset Management Standards 6",
-                        "page": 2,
-                        "chunk_index": 1,
                         "source": "sample_1.pdf",
-                        "category": "fixed_deposits_wealth"
+                        "chunk_index": 1,
+                        "category": "fixed_deposits_wealth",
+                        "page": 2
                     },
                     "similarity": 0.7235,
                     "keyword_score": 0.5,
@@ -250,11 +250,11 @@
                 {
                     "text": "• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0060.\n• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.\n• Verification reference: Form 26AS integration and quarterly statement synchronization.\nQ061: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 61)\nUnder Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective\nrate of 8.00% p.a. on a 1 to 2-year FD. [Reference Wealth Guidelines: Clause WLTH-POL-061].\n• Instrument Category: Product code WLT-CAT-02.",
                     "metadata": {
-                        "category": "fixed_deposits_wealth",
                         "page": 18,
                         "chunk_index": 4,
-                        "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
-                        "source": "sample_1.pdf"
+                        "source": "sample_1.pdf",
+                        "category": "fixed_deposits_wealth",
+                        "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)"
                     },
                     "similarity": 0.61,
                     "keyword_score": 0.6,
@@ -263,11 +263,11 @@
                 {
                     "text": "• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0070.\n• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.\n• Verification reference: Form 26AS integration and quarterly statement synchronization.\nQ071: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 71)\nUnder Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective\nrate of 8.00% p.a. on a 1 to 2-year FD. [Reference Wealth Guidelines: Clause WLTH-POL-071].\n• Instrument Category: Product code WLT-CAT-04.",
                     "metadata": {
-                        "chunk_index": 2,
-                        "source": "sample_1.pdf",
+                        "category": "fixed_deposits_wealth",
                         "page": 20,
                         "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
-                        "category": "fixed_deposits_wealth"
+                        "source": "sample_1.pdf",
+                        "chunk_index": 2
                     },
                     "similarity": 0.6098,
                     "keyword_score": 0.6,
@@ -284,16 +284,6 @@
                     "chunk_index": 2,
                     "similarity": 0.707,
                     "excerpt": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nFinBase offers digital Fixed Deposits starting with a minimum deposit of INR 1,000 up to INR 50,00,000 per booking:\nTenure Bucket\nRegular Customer Rate (p.a.)\nSenior Citizen Rate (60+ yrs)\nCompounding Frequency\n7 days to 180 days\n5.50% p.a.\n6.00% p.a.\nAt Maturity\n181 days to 364 days\n6.25% p.a.\n6.75% p.a.\nQuarterly Compounded\n1 year to less than 2 years\n7.50% p.a.\n8.00% p.a.\nQuarterly Compounded\n2 years to 3 years\n7.25% p.a.\n7.75% p.a.\nQuarterly Compounded\n3 years to 5 years\n7.00% p.a.\n7.50% p.a.\nQuarterly Compounded"
-                },
-                {
-                    "source_id": 2,
-                    "document": "sample_1.pdf",
-                    "page": 2,
-                    "section": "Section 2: Premature Liquidation and Penalties | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H | Section 4: FinBase Wealth — Mutual Funds & SIP | Section 5: FinBase Wealth — 24K Digital Gold and Silver | Section 6: Wealth Portfolio Risk & Asset Management Standards 6",
-                    "policy_references": [],
-                    "chunk_index": 1,
-                    "similarity": 0.7235,
-                    "excerpt": "• Senior Citizen Rate Advantage: Senior citizen depositors aged 60 years and above are entitled to an additional interest rate of **0.50%\np.a.** across all deposit tenures.\nSection 2: Premature Liquidation and Penalties\n• Premature Withdrawal Permitted: Customers may break or liquidate their Fixed Deposit at any time through the FinBase App.\n• Premature Penalty: A penalty of **1.00%** is deducted from the contracted interest rate applicable for the period the FD actually\nremained open.\n• 7-Day Minimum Holding Rule: If a Fixed Deposit is closed prematurely within 7 days from the booking date, **zero interest** is payable\nunder RBI regulations."
                 },
                 {
                     "source_id": 3,
@@ -329,7 +319,7 @@
             "reciprocal_rank": 1.0,
             "citation_match": true,
             "numerical_match": true,
-            "response_time_seconds": 2.46,
+            "response_time_seconds": 1.42,
             "status": "PASS",
             "manual_review": "PENDING"
         },
@@ -338,7 +328,7 @@
             "type": "paraphrased",
             "question": "How long before a failed UPI payment is returned?",
             "expected_answer": "T+2 business days for auto-reversal of the applicable failed UPI transaction",
-            "actual_answer": "If your UPI transaction failed but the money was deducted, it will be automatically credited back to you within T+2 business days in accordance with RBI and NPCI guidelines, with a dispute turnaround time of 48 business hours.",
+            "actual_answer": "If your UPI transaction fails but the money has been deducted, it is automatically credited back within T+2 business days in accordance with RBI and NPCI guidelines.",
             "expected_source": "sample_2.pdf",
             "expected_section": "Failed UPI transactions and refunds",
             "expected_conditions": [
@@ -357,11 +347,11 @@
                 {
                     "text": "Q001: My UPI transaction failed but money was deducted. When will I receive a refund? (Payment incident case\n1)\nUnder Section 2, failed UPI debits are automatically credited back within T+2 business days under RBI and NPCI guidelines. [Reference\nPayments SOP Section: Clause PAY-SOP-001].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 2.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0001.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.\nQ002: What compensation is payable if my failed transaction refund is delayed? (Payment incident case 2)",
                     "metadata": {
-                        "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
                         "source": "sample_2.pdf",
                         "category": "payments_upi",
                         "page": 9,
-                        "chunk_index": 1
+                        "chunk_index": 1,
+                        "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)"
                     },
                     "similarity": 0.6482,
                     "keyword_score": 0.5,
@@ -370,9 +360,9 @@
                 {
                     "text": "41)\nUnder Section 2, failed UPI debits are automatically credited back within T+2 business days under RBI and NPCI guidelines. [Reference\nPayments SOP Section: Clause PAY-SOP-041].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 2.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0041.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.\nQ042: What compensation is payable if my failed transaction refund is delayed? (Payment incident case 42)",
                     "metadata": {
-                        "category": "payments_upi",
-                        "chunk_index": 5,
                         "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+                        "chunk_index": 5,
+                        "category": "payments_upi",
                         "source": "sample_2.pdf",
                         "page": 15
                     },
@@ -383,11 +373,11 @@
                 {
                     "text": "• Dispute turnaround time: 48 business hours.\nQ060: What is the maximum limit for a single UPI payment? (Payment incident case 60)\nStandard maximum limit per transaction is INR 1,00,000, subject to merchant category guidelines. [Reference Payments SOP Section: Clause\nPAY-SOP-060].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 1.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0060.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.\nQ061: My UPI transaction failed but money was deducted. When will I receive a refund? (Payment incident case\n61)",
                     "metadata": {
-                        "chunk_index": 1,
-                        "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+                        "category": "payments_upi",
                         "page": 19,
                         "source": "sample_2.pdf",
-                        "category": "payments_upi"
+                        "chunk_index": 1,
+                        "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)"
                     },
                     "similarity": 0.6057,
                     "keyword_score": 0.5,
@@ -396,11 +386,11 @@
                 {
                     "text": "• Dispute turnaround time: 48 business hours.\nQ080: What is the maximum limit for a single UPI payment? (Payment incident case 80)\nStandard maximum limit per transaction is INR 1,00,000, subject to merchant category guidelines. [Reference Payments SOP Section: Clause\nPAY-SOP-080].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 1.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0080.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.\nQ081: My UPI transaction failed but money was deducted. When will I receive a refund? (Payment incident case\n81)",
                     "metadata": {
-                        "source": "sample_2.pdf",
                         "category": "payments_upi",
-                        "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
                         "chunk_index": 3,
-                        "page": 22
+                        "source": "sample_2.pdf",
+                        "page": 22,
+                        "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)"
                     },
                     "similarity": 0.6051,
                     "keyword_score": 0.5,
@@ -440,7 +430,7 @@
             "reciprocal_rank": 1.0,
             "citation_match": true,
             "numerical_match": true,
-            "response_time_seconds": 1.84,
+            "response_time_seconds": 1.27,
             "status": "PASS",
             "manual_review": "PENDING"
         },
@@ -468,11 +458,11 @@
                 {
                     "text": "• Dispute turnaround time: 48 business hours.\nQ033: What is the UPI transfer limit during the first 24 hours of resetting my PIN? (Payment incident case 33)\nUnder Section 1, there is a security cooling period restricting outward UPI payments to a maximum of INR 5,000 for the first 24 hours after a\nPIN reset. [Reference Payments SOP Section: Clause PAY-SOP-033].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 4.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0033.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.",
                     "metadata": {
-                        "source": "sample_2.pdf",
+                        "category": "payments_upi",
+                        "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
                         "chunk_index": 3,
                         "page": 14,
-                        "category": "payments_upi",
-                        "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)"
+                        "source": "sample_2.pdf"
                     },
                     "similarity": 0.7204,
                     "keyword_score": 1.0,
@@ -481,8 +471,8 @@
                 {
                     "text": "your account. [Reference Payments SOP Section: Clause PAY-SOP-082].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 3.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0082.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.\nQ083: What is the UPI transfer limit during the first 24 hours of resetting my PIN? (Payment incident case 83)\nUnder Section 1, there is a security cooling period restricting outward UPI payments to a maximum of INR 5,000 for the first 24 hours after a\nPIN reset. [Reference Payments SOP Section: Clause PAY-SOP-083].",
                     "metadata": {
-                        "source": "sample_2.pdf",
                         "page": 22,
+                        "source": "sample_2.pdf",
                         "chunk_index": 5,
                         "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
                         "category": "payments_upi"
@@ -494,10 +484,10 @@
                 {
                     "text": "your account. [Reference Payments SOP Section: Clause PAY-SOP-062].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 3.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0062.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.\nQ063: What is the UPI transfer limit during the first 24 hours of resetting my PIN? (Payment incident case 63)\nUnder Section 1, there is a security cooling period restricting outward UPI payments to a maximum of INR 5,000 for the first 24 hours after a\nPIN reset. [Reference Payments SOP Section: Clause PAY-SOP-063].",
                     "metadata": {
-                        "category": "payments_upi",
-                        "page": 19,
                         "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
                         "source": "sample_2.pdf",
+                        "category": "payments_upi",
+                        "page": 19,
                         "chunk_index": 3
                     },
                     "similarity": 0.7047,
@@ -507,10 +497,10 @@
                 {
                     "text": "your account. [Reference Payments SOP Section: Clause PAY-SOP-022].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 3.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0022.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.\nQ023: What is the UPI transfer limit during the first 24 hours of resetting my PIN? (Payment incident case 23)\nUnder Section 1, there is a security cooling period restricting outward UPI payments to a maximum of INR 5,000 for the first 24 hours after a\nPIN reset. [Reference Payments SOP Section: Clause PAY-SOP-023].",
                     "metadata": {
+                        "category": "payments_upi",
                         "source": "sample_2.pdf",
                         "page": 12,
                         "sections": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
-                        "category": "payments_upi",
                         "chunk_index": 4
                     },
                     "similarity": 0.6916,
@@ -580,7 +570,7 @@
             "reciprocal_rank": 1.0,
             "citation_match": true,
             "numerical_match": true,
-            "response_time_seconds": 0.82,
+            "response_time_seconds": 2.44,
             "status": "PASS",
             "manual_review": "PENDING"
         },
@@ -611,10 +601,10 @@
                 {
                     "text": "Section 1: Introduction and Card Tiers Overview\nFinBase issues credit cards on the Visa and RuPay payment networks. This handbook outlines the contractual terms, charges, credit limits,\ngrace periods, and reward structures governing all card variants.\n1.1 FinBase Neo Credit Card (Lifetime Free)\n• Joining & Renewal Fee: Lifetime Free (Zero joining fee, Zero annual fee forever).\n• Rewards & Cashback: Flat 1.0% unlimited cashback on all eligible retail POS and online e-commerce transactions.\n• Exclusions: Fuel purchases, wallet reload transactions, cash withdrawals, and government utility payments do not earn cashback.",
                     "metadata": {
-                        "page": 1,
-                        "source": "sample_3.pdf",
                         "chunk_index": 2,
+                        "source": "sample_3.pdf",
                         "sections": "Section 1: Introduction and Card Tiers Overview",
+                        "page": 1,
                         "category": "credit_cards"
                     },
                     "similarity": 0.6729,
@@ -624,11 +614,11 @@
                 {
                     "text": "• Foreign Currency Markup: 3.50% on all cross-border and foreign currency transactions.\n1.2 FinBase Luxe Credit Card (Lifestyle & Travel)\n• Joining & Annual Fee: INR 999 + 18% GST.\n• Annual Fee Waiver: The annual fee for subsequent years is 100% waived if the total annual card spend exceeds INR 1,20,000 in the\npreceding membership year.\n• Rewards: 2.0% cashback on online e-commerce transactions, 1.0% cashback on in-store offline POS swipes.\n• Airport Lounge Access: 4 complimentary domestic airport lounge visits per calendar year (strictly capped at 1 visit per calendar\nquarter).",
                     "metadata": {
+                        "chunk_index": 1,
+                        "category": "credit_cards",
                         "page": 2,
                         "source": "sample_3.pdf",
-                        "sections": "Section 2: Credit Limit Assignment and Enhancement | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) | Section 4: Credit Card Processing Rules & Security Standards 4",
-                        "category": "credit_cards",
-                        "chunk_index": 1
+                        "sections": "Section 2: Credit Limit Assignment and Enhancement | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) | Section 4: Credit Card Processing Rules & Security Standards 4"
                     },
                     "similarity": 0.35,
                     "keyword_score": 0.7143,
@@ -638,10 +628,10 @@
                     "text": "• Billing Engine Code: Verified under automated billing script CC-BILL-0032.\n• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.\n• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.\nQ033: Does the FinBase Neo card have any annual or joining fees? (Card operational case 33)\nNo. Under Section 1.1, the FinBase Neo Credit Card is 100% Lifetime Free with zero joining and zero renewal fees. [Reference Cardholder\nAgreement Section: Clause CC-RULE-033].\n• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.",
                     "metadata": {
                         "sections": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+                        "chunk_index": 3,
                         "page": 15,
-                        "source": "sample_3.pdf",
                         "category": "credit_cards",
-                        "chunk_index": 3
+                        "source": "sample_3.pdf"
                     },
                     "similarity": 0.5313,
                     "keyword_score": 0.4286,
@@ -650,11 +640,11 @@
                 {
                     "text": "• Customer notification: Communicated via monthly e-statement and instant transaction SMS alert.\n• Dispute window: Cardholders may report billing discrepancies within 30 days of statement generation.\nQ043: Does the FinBase Neo card have any annual or joining fees? (Card operational case 43)\nNo. Under Section 1.1, the FinBase Neo Credit Card is 100% Lifetime Free with zero joining and zero renewal fees. [Reference Cardholder\nAgreement Section: Clause CC-RULE-043].\n• Tier Scope: Applicable to Neo, Luxe, and Metal cardholders under standard agreement.\n• Billing Engine Code: Verified under automated billing script CC-BILL-0043.",
                     "metadata": {
-                        "chunk_index": 1,
-                        "sections": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
-                        "page": 17,
                         "category": "credit_cards",
-                        "source": "sample_3.pdf"
+                        "source": "sample_3.pdf",
+                        "chunk_index": 1,
+                        "page": 17,
+                        "sections": "Section 23: Cardholder FAQ Directory (Items 1 - 100)"
                     },
                     "similarity": 0.5166,
                     "keyword_score": 0.4286,
@@ -678,103 +668,15 @@
             "reciprocal_rank": 1.0,
             "citation_match": true,
             "numerical_match": true,
-            "response_time_seconds": 1.94,
+            "response_time_seconds": 2.09,
             "status": "PASS",
             "manual_review": "PENDING"
         },
         {
             "id": 7,
-            "type": "direct_factual",
             "question": "Is there a minimum balance requirement for a FinBase savings account?",
-            "expected_answer": "Zero minimum average balance with no penalty for maintaining a low or zero balance",
-            "actual_answer": "No, the FinBase Digital Savings Account operates on a 100% zero-balance structure with no Minimum Average Balance (MAB) requirement.",
-            "expected_source": "sample_4.pdf",
-            "expected_section": "Savings account balance requirements",
-            "expected_conditions": [
-                "Zero minimum average balance",
-                "No penalty"
-            ],
-            "answerable": true,
-            "supported": true,
-            "retrieved_documents": [
-                "sample_4.pdf",
-                "sample_4.pdf",
-                "sample_4.pdf",
-                "sample_4.pdf"
-            ],
-            "retrieved_chunks": [
-                {
-                    "text": "Section 1: Account Features and Minimum Balance Terms\n• Zero Minimum Balance: The FinBase Digital Savings Account operates on a 100% zero-balance structure. There is no Minimum\nAverage Balance (MAB) requirement.\n• Zero Penalty: Customers face zero penalty fees or account maintenance charges for maintaining a low or zero balance.\n• Account Opening: Paperless digital onboarding via Aadhaar OTP and Video KYC in under 5 minutes.\n• Virtual Debit Card: Instant free virtual RuPay/Visa Platinum debit card issued upon account creation.\nSection 2: Tiered Savings Account Interest Rate Slabs",
-                    "metadata": {
-                        "page": 1,
-                        "sections": "Section 1: Account Features and Minimum Balance Terms | Section 2: Tiered Savings Account Interest Rate Slabs",
-                        "chunk_index": 2,
-                        "category": "savings_banking",
-                        "source": "sample_4.pdf"
-                    },
-                    "similarity": 0.7419,
-                    "keyword_score": 1.0,
-                    "hybrid_score": 0.8451
-                },
-                {
-                    "text": "Q070: Is there any fee for closing my savings account? (Operational inquiry 70)\nNo, FinBase does not levy any account closure fee at any time. [Reference Savings Account Manual Section: Clause SAV-RULE-070].\n• Account Classification: Retail savings tier SAV-CAT-02.\n• Verification engine: Real-time ledger audit module SAV-AUD-0070.\n• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.\n• Support resolution SLA: Immediate resolution via automated banking chatbot.\nQ071: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 71)",
-                    "metadata": {
-                        "page": 20,
-                        "chunk_index": 5,
-                        "source": "sample_4.pdf",
-                        "sections": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
-                        "category": "savings_banking"
-                    },
-                    "similarity": 0.6293,
-                    "keyword_score": 0.8889,
-                    "hybrid_score": 0.7331
-                },
-                {
-                    "text": "• Support resolution SLA: Immediate resolution via automated banking chatbot.\nQ060: Is there any fee for closing my savings account? (Operational inquiry 60)\nNo, FinBase does not levy any account closure fee at any time. [Reference Savings Account Manual Section: Clause SAV-RULE-060].\n• Account Classification: Retail savings tier SAV-CAT-01.\n• Verification engine: Real-time ledger audit module SAV-AUD-0060.\n• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.\n• Support resolution SLA: Immediate resolution via automated banking chatbot.\nQ061: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 61)",
-                    "metadata": {
-                        "chunk_index": 1,
-                        "category": "savings_banking",
-                        "page": 19,
-                        "sections": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
-                        "source": "sample_4.pdf"
-                    },
-                    "similarity": 0.6229,
-                    "keyword_score": 0.8889,
-                    "hybrid_score": 0.7293
-                },
-                {
-                    "text": "• Support resolution SLA: Immediate resolution via automated banking chatbot.\nQ090: Is there any fee for closing my savings account? (Operational inquiry 90)\nNo, FinBase does not levy any account closure fee at any time. [Reference Savings Account Manual Section: Clause SAV-RULE-090].\n• Account Classification: Retail savings tier SAV-CAT-01.\n• Verification engine: Real-time ledger audit module SAV-AUD-0090.\n• Statement proof: Visible in quarterly account statements and downloadable TDS certificates.\n• Support resolution SLA: Immediate resolution via automated banking chatbot.\nQ091: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 91)",
-                    "metadata": {
-                        "chunk_index": 1,
-                        "category": "savings_banking",
-                        "source": "sample_4.pdf",
-                        "page": 24,
-                        "sections": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)"
-                    },
-                    "similarity": 0.6217,
-                    "keyword_score": 0.8889,
-                    "hybrid_score": 0.7286
-                }
-            ],
-            "citations": [
-                {
-                    "source_id": 1,
-                    "document": "sample_4.pdf",
-                    "page": 1,
-                    "section": "Section 1: Account Features and Minimum Balance Terms | Section 2: Tiered Savings Account Interest Rate Slabs",
-                    "policy_references": [],
-                    "chunk_index": 2,
-                    "similarity": 0.7419,
-                    "excerpt": "Section 1: Account Features and Minimum Balance Terms\n• Zero Minimum Balance: The FinBase Digital Savings Account operates on a 100% zero-balance structure. There is no Minimum\nAverage Balance (MAB) requirement.\n• Zero Penalty: Customers face zero penalty fees or account maintenance charges for maintaining a low or zero balance.\n• Account Opening: Paperless digital onboarding via Aadhaar OTP and Video KYC in under 5 minutes.\n• Virtual Debit Card: Instant free virtual RuPay/Visa Platinum debit card issued upon account creation.\nSection 2: Tiered Savings Account Interest Rate Slabs"
-                }
-            ],
-            "retrieval_hit": true,
-            "source_precision_at_k": 1.0,
-            "reciprocal_rank": 1.0,
-            "citation_match": true,
-            "numerical_match": true,
-            "response_time_seconds": 2.15,
-            "status": "PASS",
+            "status": "ERROR",
+            "error": "ServerError",
             "manual_review": "PENDING"
         },
         {
@@ -782,7 +684,7 @@
             "type": "conditional",
             "question": "What is the personal loan foreclosure charge after 18 months?",
             "expected_answer": "3% of the outstanding principal plus 18% GST, subject to applicable loan terms",
-            "actual_answer": "According to FinBase Personal Loan Policy Section 4.2, if a personal loan is closed prior to completing 24 months (such as after 18 months), the applicable foreclosure charge is 3% of the outstanding principal balance plus 18% GST.",
+            "actual_answer": "According to FinBase Personal Loan Policy Section 4.2, if the loan is closed prior to completing 24 months (such as after 18 months), the applicable foreclosure charge is 3% of the outstanding principal balance plus 18% GST.",
             "expected_source": "sample_5.pdf",
             "expected_section": "Personal loan foreclosure",
             "expected_conditions": [
@@ -801,11 +703,11 @@
                 {
                     "text": "According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure\ncharge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-061].\n• Applicability: All retail borrowers under loan tier code PL-02.\n• Verification note: Checked automatically via core lending system rule PL-VAL-0061.\n• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.\n• Escalation SLA: 24 business hours for credit review.\nQ062: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 62)",
                     "metadata": {
-                        "chunk_index": 5,
                         "page": 19,
-                        "source": "sample_5.pdf",
                         "category": "personal_loans",
-                        "sections": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)"
+                        "sections": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+                        "chunk_index": 5,
+                        "source": "sample_5.pdf"
                     },
                     "similarity": 0.6523,
                     "keyword_score": 1.0,
@@ -815,10 +717,10 @@
                     "text": "According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure\ncharge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-011].\n• Applicability: All retail borrowers under loan tier code PL-04.\n• Verification note: Checked automatically via core lending system rule PL-VAL-0011.\n• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.\n• Escalation SLA: 24 business hours for credit review.\nQ012: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 12)",
                     "metadata": {
                         "page": 11,
-                        "chunk_index": 3,
+                        "category": "personal_loans",
                         "sections": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
                         "source": "sample_5.pdf",
-                        "category": "personal_loans"
+                        "chunk_index": 3
                     },
                     "similarity": 0.6495,
                     "keyword_score": 1.0,
@@ -827,11 +729,11 @@
                 {
                     "text": "According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure\ncharge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-031].\n• Applicability: All retail borrowers under loan tier code PL-04.\n• Verification note: Checked automatically via core lending system rule PL-VAL-0031.\n• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.\n• Escalation SLA: 24 business hours for credit review.\nQ032: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 32)",
                     "metadata": {
-                        "page": 14,
                         "source": "sample_5.pdf",
-                        "category": "personal_loans",
+                        "chunk_index": 5,
+                        "page": 14,
                         "sections": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
-                        "chunk_index": 5
+                        "category": "personal_loans"
                     },
                     "similarity": 0.6495,
                     "keyword_score": 1.0,
@@ -840,9 +742,9 @@
                 {
                     "text": "According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure\ncharge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-071].\n• Applicability: All retail borrowers under loan tier code PL-04.\n• Verification note: Checked automatically via core lending system rule PL-VAL-0071.\n• Exception criteria: Any deviation requires approval from Risk Level 3 Underwriting Manager.\n• Escalation SLA: 24 business hours for credit review.\nQ072: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 72)",
                     "metadata": {
+                        "source": "sample_5.pdf",
                         "category": "personal_loans",
                         "chunk_index": 3,
-                        "source": "sample_5.pdf",
                         "sections": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
                         "page": 21
                     },
@@ -910,7 +812,7 @@
             "reciprocal_rank": 1.0,
             "citation_match": true,
             "numerical_match": true,
-            "response_time_seconds": 1.29,
+            "response_time_seconds": 3.43,
             "status": "PASS",
             "manual_review": "PENDING"
         },
@@ -919,7 +821,7 @@
             "type": "multi_condition",
             "question": "Which documents are accepted for KYC verification?",
             "expected_answer": "Aadhaar, PAN, valid Indian passport, driving licence and voter ID, subject to applicable verification requirements",
-            "actual_answer": "In accordance with RBI Master Directions on KYC, FinBase accepts the following 5 Officially Valid Documents for identity and address verification: 1. Aadhaar Card (Via UIDAI DigiLocker OTP or masked paper e-Aadhaar), 2. PAN Card (Mandatory for credit cards, personal loans, and deposits exceeding INR 50,000), 3. Indian Passport (Must be valid and unexpired), 4. Driving License (Smart card or verifiable DigiLocker document), and 5. Voter ID Card (Issued by the Election Commission of India).",
+            "actual_answer": "In accordance with RBI Master Directions on KYC, FinBase accepts 5 Officially Valid Documents for identity and address verification: 1. Aadhaar Card (Via UIDAI DigiLocker OTP or masked paper e-Aadhaar), 2. PAN Card (Mandatory for credit cards, personal loans, and deposits exceeding INR 50,000), 3. Indian Passport (Must be valid and unexpired), 4. Driving License (Smart card or verifiable DigiLocker document), and 5. Voter ID Card (Issued by the Election Commission of India).",
             "expected_source": "sample_6.pdf",
             "expected_section": "KYC documentation",
             "expected_conditions": [
@@ -937,11 +839,11 @@
                 {
                     "text": "Section 2: Officially Valid Documents (OVD) Accepted\nIn accordance with RBI Master Directions on KYC, FinBase accepts the following 5 Officially Valid Documents for identity and address\nverification:\n1. Aadhaar Card (Via UIDAI DigiLocker OTP or masked paper e-Aadhaar).\n2. PAN Card (Mandatory for credit cards, personal loans, and deposits exceeding INR 50,000).\n3. Indian Passport (Must be valid and unexpired).\n4. Driving License (Smart card or verifiable DigiLocker document).\n5. Voter ID Card (Issued by the Election Commission of India).\nSection 3: Video KYC Process, Timings, and Prerequisites",
                     "metadata": {
-                        "page": 2,
+                        "chunk_index": 1,
+                        "sections": "Section 2: Officially Valid Documents (OVD) Accepted | Section 3: Video KYC Process, Timings, and Prerequisites | Section 4: Account Inactivity, Dormancy, and Reactivation | Section 5: Electronic Fraud & Zero Liability Policy | Section 6: Emergency Account & Card Blocking Protocols | Section 7: Information Security Architecture & Telemetry Standards 7",
                         "category": "kyc_security",
                         "source": "sample_6.pdf",
-                        "sections": "Section 2: Officially Valid Documents (OVD) Accepted | Section 3: Video KYC Process, Timings, and Prerequisites | Section 4: Account Inactivity, Dormancy, and Reactivation | Section 5: Electronic Fraud & Zero Liability Policy | Section 6: Emergency Account & Card Blocking Protocols | Section 7: Information Security Architecture & Telemetry Standards 7",
-                        "chunk_index": 1
+                        "page": 2
                     },
                     "similarity": 0.6806,
                     "keyword_score": 0.8,
@@ -950,10 +852,10 @@
                 {
                     "text": "• Security Event Log: Captured under SIEM audit stream SEC-LOG-0045.\n• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.\n• Regulatory reporting window: Within 6 hours of incident confirmation.\nQ046: What Officially Valid Documents (OVD) are accepted for KYC? (Security case 46)\nUnder Section 2, FinBase accepts 5 OVDs: Aadhaar Card, PAN Card, Passport, Driving License, and Voter ID Card. [Reference KYC &\nSecurity Manual: Clause SEC-POL-046].\n• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.",
                     "metadata": {
-                        "sections": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
-                        "page": 15,
-                        "source": "sample_6.pdf",
                         "category": "kyc_security",
+                        "source": "sample_6.pdf",
+                        "page": 15,
+                        "sections": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
                         "chunk_index": 6
                     },
                     "similarity": 0.6278,
@@ -963,11 +865,11 @@
                 {
                     "text": "• Security Event Log: Captured under SIEM audit stream SEC-LOG-0075.\n• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.\n• Regulatory reporting window: Within 6 hours of incident confirmation.\nQ076: What Officially Valid Documents (OVD) are accepted for KYC? (Security case 76)\nUnder Section 2, FinBase accepts 5 OVDs: Aadhaar Card, PAN Card, Passport, Driving License, and Voter ID Card. [Reference KYC &\nSecurity Manual: Clause SEC-POL-076].\n• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.",
                     "metadata": {
+                        "sections": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
                         "page": 20,
                         "category": "kyc_security",
-                        "chunk_index": 6,
-                        "sections": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
-                        "source": "sample_6.pdf"
+                        "source": "sample_6.pdf",
+                        "chunk_index": 6
                     },
                     "similarity": 0.6278,
                     "keyword_score": 0.8,
@@ -976,10 +878,10 @@
                 {
                     "text": "• Security Event Log: Captured under SIEM audit stream SEC-LOG-0015.\n• Escalation Protocol: Dispatched directly to FinBase Incident Response Team.\n• Regulatory reporting window: Within 6 hours of incident confirmation.\nQ016: What Officially Valid Documents (OVD) are accepted for KYC? (Security case 16)\nUnder Section 2, FinBase accepts 5 OVDs: Aadhaar Card, PAN Card, Passport, Driving License, and Voter ID Card. [Reference KYC &\nSecurity Manual: Clause SEC-POL-016].\n• Verification Protocol: Regulated under RBI Master Directions KYC-SEC-DIR-02.",
                     "metadata": {
-                        "sections": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
-                        "chunk_index": 6,
                         "category": "kyc_security",
                         "source": "sample_6.pdf",
+                        "sections": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+                        "chunk_index": 6,
                         "page": 10
                     },
                     "similarity": 0.6225,
@@ -1004,7 +906,7 @@
             "reciprocal_rank": 1.0,
             "citation_match": true,
             "numerical_match": true,
-            "response_time_seconds": 1.52,
+            "response_time_seconds": 2.06,
             "status": "PASS",
             "manual_review": "PENDING"
         },
@@ -1031,11 +933,11 @@
                 {
                     "text": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nFinBase offers digital Fixed Deposits starting with a minimum deposit of INR 1,000 up to INR 50,00,000 per booking:\nTenure Bucket\nRegular Customer Rate (p.a.)\nSenior Citizen Rate (60+ yrs)\nCompounding Frequency\n7 days to 180 days\n5.50% p.a.\n6.00% p.a.\nAt Maturity\n181 days to 364 days\n6.25% p.a.\n6.75% p.a.\nQuarterly Compounded\n1 year to less than 2 years\n7.50% p.a.\n8.00% p.a.\nQuarterly Compounded\n2 years to 3 years\n7.25% p.a.\n7.75% p.a.\nQuarterly Compounded\n3 years to 5 years\n7.00% p.a.\n7.50% p.a.\nQuarterly Compounded",
                     "metadata": {
-                        "chunk_index": 2,
-                        "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
-                        "category": "fixed_deposits_wealth",
                         "source": "sample_1.pdf",
-                        "page": 1
+                        "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+                        "page": 1,
+                        "category": "fixed_deposits_wealth",
+                        "chunk_index": 2
                     },
                     "similarity": 0.4446,
                     "keyword_score": 0.5,
@@ -1044,11 +946,11 @@
                 {
                     "text": "PL-PRIME\nINR 5,00,001\nINR 10,00,000\n24, 36, 48, 60\nHigh-income Salaried\nPL-EXECUTIVE\nINR 10,00,001\nINR 15,00,000\n36, 48, 60\nExecutive Tier (Income >\nINR 1.5L/mo)\nSection 4: Interest Rate Mechanics & Processing Fees\n4.1 Annual Percentage Rate (APR)\nPersonal loan interest rates are fixed throughout the contracted tenure, calculated on a monthly reducing balance method.\n• Base APR Tier 1 (CIBIL 780+): 10.49% to 11.99% per annum.\n• Base APR Tier 2 (CIBIL 750 to 779): 12.00% to 13.99% per annum.\n• Base APR Tier 3 (CIBIL 720 to 749): 14.00% to 16.99% per annum.\n4.2 Upfront Processing Charges",
                     "metadata": {
-                        "source": "sample_5.pdf",
-                        "chunk_index": 4,
-                        "sections": "Section 3: Loan Quantums, Slabs, and Tenure Options | Section 4: Interest Rate Mechanics & Processing Fees | Section 5: Repayment, EMI Mandate, and Default Penalties",
+                        "category": "personal_loans",
                         "page": 2,
-                        "category": "personal_loans"
+                        "sections": "Section 3: Loan Quantums, Slabs, and Tenure Options | Section 4: Interest Rate Mechanics & Processing Fees | Section 5: Repayment, EMI Mandate, and Default Penalties",
+                        "source": "sample_5.pdf",
+                        "chunk_index": 4
                     },
                     "similarity": 0.4267,
                     "keyword_score": 0.5,
@@ -1059,9 +961,9 @@
                     "metadata": {
                         "source": "sample_1.pdf",
                         "page": 13,
-                        "category": "fixed_deposits_wealth",
                         "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
-                        "chunk_index": 4
+                        "chunk_index": 4,
+                        "category": "fixed_deposits_wealth"
                     },
                     "similarity": 0.417,
                     "keyword_score": 0.5,
@@ -1070,10 +972,10 @@
                 {
                     "text": "• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0040.\n• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.\n• Verification reference: Form 26AS integration and quarterly statement synchronization.\nQ041: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 41)\nUnder Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective\nrate of 8.00% p.a. on a 1 to 2-year FD. [Reference Wealth Guidelines: Clause WLTH-POL-041].\n• Instrument Category: Product code WLT-CAT-02.",
                     "metadata": {
-                        "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
                         "category": "fixed_deposits_wealth",
                         "source": "sample_1.pdf",
                         "page": 15,
+                        "sections": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
                         "chunk_index": 2
                     },
                     "similarity": 0.4132,
@@ -1087,7 +989,7 @@
             "reciprocal_rank": null,
             "citation_match": null,
             "numerical_match": null,
-            "response_time_seconds": 1.71,
+            "response_time_seconds": 2.2,
             "status": "PASS",
             "manual_review": "PENDING"
         },
@@ -1114,10 +1016,10 @@
                 {
                     "text": "Section 1: Executive Summary & Objective\nFinBase Technologies Private Limited ('FinBase') operates a regulated digital lending platform in partnership with licensed Reserve Bank of\nIndia (RBI) Non-Banking Financial Companies (NBFCs) and Scheduled Commercial Banks.\nThe objective of this Personal Loans Master Policy is to provide transparent, standardized, and legally binding guidelines regarding\nunderwriting criteria, loan tenure, interest pricing mechanisms, loan servicing, default penalties, and loan closure workflows.\nThis document serves as the single source of truth for both customer-facing interactions and internal underwriting operations.\nSection 2: Borrower Eligibility Criteria",
                     "metadata": {
-                        "page": 1,
                         "category": "personal_loans",
-                        "sections": "Section 1: Executive Summary & Objective | Section 2: Borrower Eligibility Criteria",
+                        "page": 1,
                         "chunk_index": 2,
+                        "sections": "Section 1: Executive Summary & Objective | Section 2: Borrower Eligibility Criteria",
                         "source": "sample_5.pdf"
                     },
                     "similarity": 0.5113,
@@ -1127,11 +1029,11 @@
                 {
                     "text": "remaining unpaid balance.\n3.3 Finance Charges and Annual Percentage Rate (APR)\n• Unpaid statement balances attract interest at 3.49% per month (effective 41.88% per annum), calculated from transaction date until full\nrealization.\n• Cash advances from ATMs do not enjoy any grace period; interest accrues from the timestamp of cash withdrawal at 3.49% per month.\nSection 4: Credit Card Processing Rules & Security Standards 4\nFinBase Credit Card Operations Standard FB-CCO-004 outlines tokenization, fraud scoring, and chargeback protocols.\nEvery transaction is analyzed in real-time by the neural risk engine for geographic anomalies, velocity bursts, and merchant category risks.",
                     "metadata": {
-                        "category": "credit_cards",
                         "chunk_index": 5,
+                        "page": 2,
                         "source": "sample_3.pdf",
                         "sections": "Section 2: Credit Limit Assignment and Enhancement | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD) | Section 4: Credit Card Processing Rules & Security Standards 4",
-                        "page": 2
+                        "category": "credit_cards"
                     },
                     "similarity": 0.4646,
                     "keyword_score": 0.3333,
@@ -1140,11 +1042,11 @@
                 {
                     "text": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage\nFinBase offers digital Fixed Deposits starting with a minimum deposit of INR 1,000 up to INR 50,00,000 per booking:\nTenure Bucket\nRegular Customer Rate (p.a.)\nSenior Citizen Rate (60+ yrs)\nCompounding Frequency\n7 days to 180 days\n5.50% p.a.\n6.00% p.a.\nAt Maturity\n181 days to 364 days\n6.25% p.a.\n6.75% p.a.\nQuarterly Compounded\n1 year to less than 2 years\n7.50% p.a.\n8.00% p.a.\nQuarterly Compounded\n2 years to 3 years\n7.25% p.a.\n7.75% p.a.\nQuarterly Compounded\n3 years to 5 years\n7.00% p.a.\n7.50% p.a.\nQuarterly Compounded",
                     "metadata": {
-                        "category": "fixed_deposits_wealth",
+                        "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
                         "page": 1,
-                        "source": "sample_1.pdf",
                         "chunk_index": 2,
-                        "sections": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage"
+                        "category": "fixed_deposits_wealth",
+                        "source": "sample_1.pdf"
                     },
                     "similarity": 0.4598,
                     "keyword_score": 0.3333,
@@ -1153,11 +1055,11 @@
                 {
                     "text": "• No write-offs, settlements, or restructured loan flags on record within the last 36 months.\n• Total existing Fixed Obligation to Income Ratio (FOIR) must not exceed 55% including the proposed FinBase EMI.\nSection 3: Loan Quantums, Slabs, and Tenure Options\nFinBase offers personal loan facilities structured into standardized quantum bands based on verified income and risk scoring:\nLoan Slab Code\nMinimum Amount\nMaximum Amount\nPermitted Tenures (Months)\nTarget Segment\nPL-MICRO\nINR 50,000\nINR 1,50,000\n12, 18, 24\nFirst-time Borrowers\nPL-CORE\nINR 1,50,001\nINR 5,00,000\n12, 24, 36, 48\nMid-income Salaried\nPL-PRIME\nINR 5,00,001\nINR 10,00,000\n24, 36, 48, 60\nHigh-income Salaried\nPL-EXECUTIVE",
                     "metadata": {
-                        "category": "personal_loans",
                         "sections": "Section 3: Loan Quantums, Slabs, and Tenure Options | Section 4: Interest Rate Mechanics & Processing Fees | Section 5: Repayment, EMI Mandate, and Default Penalties",
-                        "source": "sample_5.pdf",
                         "page": 2,
-                        "chunk_index": 3
+                        "chunk_index": 3,
+                        "category": "personal_loans",
+                        "source": "sample_5.pdf"
                     },
                     "similarity": 0.5122,
                     "keyword_score": 0.2222,
@@ -1170,7 +1072,7 @@
             "reciprocal_rank": null,
             "citation_match": null,
             "numerical_match": null,
-            "response_time_seconds": 1.67,
+            "response_time_seconds": 1.08,
             "status": "PASS",
             "manual_review": "PENDING"
         }

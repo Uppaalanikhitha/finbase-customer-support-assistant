@@ -1,4 +1,4 @@
-# FinBase - AI-Powered FinTech Customer Support Assistant
+﻿# FinBase - AI-Powered FinTech Customer Support Assistant
 
 ## Project Overview
 
@@ -36,7 +36,7 @@ is unavailable.
 | Frontend | React.js, Vite, CSS |
 | PDF Extraction | PyMuPDF |
 | Text Chunking | LangChain |
-| Embedding Model | all-MiniLM-L6-v2 |
+| Embedding Model | all-MiniLM-L6-v2 (FastEmbed / ONNX Runtime) |
 | Vector Database | ChromaDB |
 | Large Language Model | Gemini 3.5 Flash-Lite |
 | API Communication | REST API |
@@ -64,7 +64,7 @@ flowchart TD
         A[Six Financial PDFs] --> B[PDF Text and Table Extraction]
         B --> C[Text Preprocessing]
         C --> D[Text Chunking]
-        D --> E[Sentence Transformer Embeddings]
+        D --> E[FastEmbed ONNX Embeddings]
         E --> F[(ChromaDB Vector Store)]
     end
 
@@ -131,28 +131,28 @@ Document hashing is used to skip unchanged PDFs during indexing.
 
 ```text
 finbase-customer-support-assistant/
-├── backend/
-│   ├── app/
-│   │   ├── evaluation/
-│   │   ├── routes/
-│   │   ├── schemas/
-│   │   ├── services/
-│   │   └── main.py
-│   ├── data/
-│   ├── vector_store/
-│   ├── requirements.txt
-│   └── .env.example
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── services/
-│   │   ├── App.jsx
-│   │   └── App.css
-│   └── package.json
-├── tests/
-│   └── test_pipeline.py
-├── .gitignore
-└── README.md
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ app/
+â”‚   â”‚   â”œâ”€â”€ evaluation/
+â”‚   â”‚   â”œâ”€â”€ routes/
+â”‚   â”‚   â”œâ”€â”€ schemas/
+â”‚   â”‚   â”œâ”€â”€ services/
+â”‚   â”‚   â””â”€â”€ main.py
+â”‚   â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ vector_store/
+â”‚   â”œâ”€â”€ requirements.txt
+â”‚   â””â”€â”€ .env.example
+â”œâ”€â”€ frontend/
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ components/
+â”‚   â”‚   â”œâ”€â”€ services/
+â”‚   â”‚   â”œâ”€â”€ App.jsx
+â”‚   â”‚   â””â”€â”€ App.css
+â”‚   â””â”€â”€ package.json
+â”œâ”€â”€ tests/
+â”‚   â””â”€â”€ test_pipeline.py
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
 ```
 
 ## Installation and Setup
@@ -279,6 +279,22 @@ not recur during the second evaluation.
 
 Source-level metrics measure document matches rather than
 manually verified chunk-level relevance.
+
+### ONNX Deployment Optimization
+
+The embedding implementation was migrated to FastEmbed with ONNX
+Runtime to reduce memory usage for free-tier cloud deployment.
+
+- Total indexed chunks: 993
+- Automated pipeline tests: 8/8 passed
+- RAG evaluation: 10 passed, 0 failed, 1 API error
+- The question affected by the API error passed on a separate retest.
+- Source hit rate: 100%
+- Source precision: 93.75%
+- Citation document match: 100%
+
+Cloud memory usage is yet to be verified.
+
 
 ### Sample Test Results
 
