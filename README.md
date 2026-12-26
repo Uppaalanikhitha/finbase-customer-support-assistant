@@ -1,31 +1,39 @@
-﻿# FinBase - AI-Powered FinTech Customer Support Assistant
+﻿# FinBase – AI-Powered FinTech Customer Support Assistant
 
 ## Project Overview
 
-FinBase is an AI-powered customer support assistant that uses
-Retrieval-Augmented Generation (RAG) to answer financial questions
-based on a predefined knowledge base.
+FinBase is an AI-powered financial customer support assistant built using Retrieval-Augmented Generation (RAG). It answers customer questions based on a predefined knowledge base containing six financial policy documents.
 
-The application retrieves relevant information from financial policy
-documents and generates accurate, context-based answers with source
-citations. It avoids answering questions when sufficient information
-is unavailable.
+The application retrieves relevant information from the documents and uses Gemini to generate grounded, customer-friendly answers with source citations. When sufficient information is unavailable, it avoids generating unsupported answers.
 
-## Features
+## Live Deployment
 
-- AI-powered financial customer support
+- **Live Application:** https://finbase-customer-support-frontend.onrender.com
+- **Backend API:** https://finbase-customer-support-assistant-udo8.onrender.com
+- **API Documentation:** https://finbase-customer-support-assistant-udo8.onrender.com/docs
+- **Health Check:** https://finbase-customer-support-assistant-udo8.onrender.com/health
+
+Both the frontend and backend are successfully deployed on Render's free tier.
+
+> Note: The backend may take 50 seconds or more to respond to the first request after a period of inactivity.
+
+## Key Features
+
+- AI-powered financial question answering
 - Knowledge base containing six financial PDF documents
-- PDF text and table extraction
+- PDF text and structured table extraction
 - Text preprocessing and metadata preservation
 - Semantic and keyword-based hybrid retrieval
 - Persistent vector database
 - Grounded answer generation using Gemini
-- Document, page and section citations
-- Conversation memory and query rewriting
-- Prompt injection protection
+- Document, page, section and policy references
+- Expandable source evidence
+- Conversation memory and follow-up question handling
+- Prompt injection safeguards
 - Unsupported question handling
 - Interactive React chat interface
 - Automated evaluation and pipeline testing
+- Cloud deployment using Render
 
 ## Technology Stack
 
@@ -36,16 +44,18 @@ is unavailable.
 | Frontend | React.js, Vite, CSS |
 | PDF Extraction | PyMuPDF |
 | Text Chunking | LangChain |
-| Embedding Model | all-MiniLM-L6-v2 (FastEmbed / ONNX Runtime) |
+| Embedding Model | all-MiniLM-L6-v2 |
+| Embedding Framework | FastEmbed, ONNX Runtime |
 | Vector Database | ChromaDB |
 | Large Language Model | Gemini 3.5 Flash-Lite |
 | API Communication | REST API |
 | Testing | Pytest |
 | Version Control | Git and GitHub |
+| Deployment | Render |
 
 ## Knowledge Base
 
-The application uses six financial policy documents:
+The application uses six financial policy documents covering different banking products and services.
 
 | Document | Category |
 |---|---|
@@ -83,29 +93,28 @@ flowchart TD
     end
 ```
 
-The application consists of two main pipelines.
+## How It Works
 
-### Document Ingestion Pipeline
+### 1. Document Ingestion
 
-PDF Documents
--> Text and Table Extraction
--> Text Preprocessing
--> Text Chunking
--> Embedding Generation
--> ChromaDB Vector Store
+- Extracts text and tables from the six financial PDFs.
+- Cleans unnecessary formatting while preserving financial values.
+- Maintains document names, page numbers and section metadata.
+- Splits the processed text into overlapping chunks.
+- Generates vector embeddings using FastEmbed.
+- Stores embeddings and metadata in ChromaDB.
+- Uses document hashing to skip unchanged documents during indexing.
 
-### Question Answering Pipeline
+### 2. Retrieval and Answer Generation
 
-Customer Question
--> React Frontend
--> FastAPI Backend
--> Conversation Context and Query Rewriting
--> Query Embedding
--> Hybrid Retrieval
--> Relevant Context
--> Gemini LLM
--> Grounded Answer and Source Citations
--> Customer Interface
+- Accepts customer questions through the React interface.
+- Uses conversation history to rewrite follow-up questions.
+- Converts the question into a vector embedding.
+- Retrieves relevant document chunks using semantic and keyword-based hybrid search.
+- Passes the retrieved context to Gemini with grounded instructions.
+- Generates an answer using the available context.
+- Maps citations to actual retrieved document metadata.
+- Returns an insufficient-information response when the available context does not support an answer.
 
 ## RAG Configuration
 
@@ -122,38 +131,37 @@ Customer Question
 | Semantic Score Weight | 0.6 |
 | Keyword Score Weight | 0.4 |
 
-Important query keywords receive additional weight during retrieval
-to improve the ranking of relevant financial information.
-
-Document hashing is used to skip unchanged PDFs during indexing.
+Weighted keyword scoring is used to improve the retrieval of important financial terms.
 
 ## Project Structure
 
 ```text
 finbase-customer-support-assistant/
-â”œâ”€â”€ backend/
-â”‚   â”œâ”€â”€ app/
-â”‚   â”‚   â”œâ”€â”€ evaluation/
-â”‚   â”‚   â”œâ”€â”€ routes/
-â”‚   â”‚   â”œâ”€â”€ schemas/
-â”‚   â”‚   â”œâ”€â”€ services/
-â”‚   â”‚   â””â”€â”€ main.py
-â”‚   â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ vector_store/
-â”‚   â”œâ”€â”€ requirements.txt
-â”‚   â””â”€â”€ .env.example
-â”œâ”€â”€ frontend/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ components/
-â”‚   â”‚   â”œâ”€â”€ services/
-â”‚   â”‚   â”œâ”€â”€ App.jsx
-â”‚   â”‚   â””â”€â”€ App.css
-â”‚   â””â”€â”€ package.json
-â”œâ”€â”€ tests/
-â”‚   â””â”€â”€ test_pipeline.py
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
+|-- backend/
+|   |-- app/
+|   |   |-- evaluation/
+|   |   |-- routes/
+|   |   |-- schemas/
+|   |   |-- services/
+|   |   `-- main.py
+|   |-- data/
+|   |-- vector_store/
+|   |-- requirements.txt
+|   `-- .env.example
+|-- frontend/
+|   |-- src/
+|   |   |-- components/
+|   |   |-- services/
+|   |   |-- App.jsx
+|   |   `-- App.css
+|   `-- package.json
+|-- tests/
+|   `-- test_pipeline.py
+|-- .gitignore
+`-- README.md
 ```
+
+The vector store is generated during document indexing.
 
 ## Installation and Setup
 
@@ -164,7 +172,14 @@ finbase-customer-support-assistant/
 - Git
 - Gemini API key
 
-### 1. Backend Setup
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Uppaalanikhitha/finbase-customer-support-assistant.git
+cd finbase-customer-support-assistant
+```
+
+### 2. Backend Setup
 
 ```bash
 cd backend
@@ -177,16 +192,21 @@ Activate the virtual environment on Windows PowerShell:
 .\venv\Scripts\Activate.ps1
 ```
 
-Install the required dependencies:
+For Linux or macOS:
+
+```bash
+source venv/bin/activate
+```
+
+Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Environment Variables
+### 3. Configure Environment Variables
 
-Create a `.env` file inside the backend directory using
-`.env.example` as a reference.
+Create a `.env` file inside the backend directory using `.env.example` as a reference.
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
@@ -194,12 +214,13 @@ GEMINI_MODEL=gemini-3.5-flash-lite
 ALLOWED_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
 ```
 
-Replace the placeholder with a valid Gemini API key in your local
-`.env` file only. Never commit API keys to GitHub.
+Replace the API key placeholder with a valid Gemini API key.
 
-### 3. Index the Financial Documents
+Never commit actual API keys or `.env` files to GitHub.
 
-Ensure all six PDF documents are available in `backend/data`.
+### 4. Index the Financial Documents
+
+Ensure all six PDF documents are available inside `backend/data`.
 
 Run the following command from the backend directory:
 
@@ -207,21 +228,19 @@ Run the following command from the backend directory:
 python -m app.services.indexing
 ```
 
-This generates embeddings and stores them in ChromaDB.
+This processes the documents, generates embeddings and stores them in ChromaDB.
 
-### 4. Start the Backend
+### 5. Start the Backend
 
 ```bash
 python -m uvicorn app.main:app --reload
 ```
 
-Backend URL: http://127.0.0.1:8000
+- Backend: http://127.0.0.1:8000
+- API Documentation: http://127.0.0.1:8000/docs
+- Health Check: http://127.0.0.1:8000/health
 
-API Documentation: http://127.0.0.1:8000/docs
-
-Health Check: http://127.0.0.1:8000/health
-
-### 5. Start the Frontend
+### 6. Start the Frontend
 
 Open another terminal from the project root.
 
@@ -231,7 +250,7 @@ npm install
 npm run dev
 ```
 
-Frontend URL: http://localhost:5173
+Open http://localhost:5173 in your browser.
 
 ## API Endpoints
 
@@ -250,69 +269,69 @@ Frontend URL: http://localhost:5173
 }
 ```
 
-The API returns the generated answer, conversation ID,
-rewritten question, supported status and source citations.
+The API response contains:
+
+- Conversation ID
+- Original question
+- Rewritten question
+- Generated answer
+- Supported status
+- Source citations
+- Retrieved evidence
+
+The conversation ID can be reused for follow-up questions.
 
 ## Evaluation Results
 
-The RAG pipeline was evaluated using 11 predefined questions
-covering all six financial categories, paraphrased questions,
-unsupported questions and prompt injection attempts.
+The RAG pipeline was evaluated using 11 predefined questions covering all six financial categories, paraphrased questions, unsupported questions and prompt injection attempts.
 
-### Baseline vs Improved Results
+### Baseline vs Improved Retrieval
 
 | Metric | Baseline | Improved |
 |---|---:|---:|
 | Total Tests | 11 | 11 |
 | Passed | 8 | 11 |
 | Failed | 2 | 0 |
-| Errors | 1 | 0 |
+| API Errors | 1 | 0 |
 | Automated Pass Rate | 72.73% | 100% |
 | Source Hit Rate@4 | 100% | 100% |
 | Source Precision@4 | 100% | 94.44% |
 | Source-level MRR | 1.0 | 1.0 |
 | Citation Document Match | 87.5% | 100% |
 
-The improvement involved weighted keyword scoring and a correction
-to the numerical evaluation function. The initial API error did
-not recur during the second evaluation.
+The improvements included weighted keyword scoring and correction of the numerical evaluation function. The initial API error did not recur during the second evaluation.
 
-Source-level metrics measure document matches rather than
-manually verified chunk-level relevance.
+### Final ONNX Implementation Results
 
-### ONNX Deployment Optimization
+| Metric | Result |
+|---|---:|
+| Indexed Chunks | 993 |
+| Automated Pipeline Tests | 8/8 passed |
+| RAG Evaluation Questions | 11 |
+| Passed | 10 |
+| Failed | 0 |
+| API Errors | 1 |
+| Source Hit Rate | 100% |
+| Source Precision | 93.75% |
+| Citation Document Match | 100% |
 
-The embedding implementation was migrated to FastEmbed with ONNX
-Runtime to reduce memory usage for free-tier cloud deployment.
+The question affected by the API error passed during a separate retest.
 
-- Total indexed chunks: 993
-- Automated pipeline tests: 8/8 passed
-- RAG evaluation: 10 passed, 0 failed, 1 API error
-- The question affected by the API error passed on a separate retest.
-- Source hit rate: 100%
-- Source precision: 93.75%
-- Citation document match: 100%
+Source-level metrics measure document matches rather than manually verified chunk-level relevance. These results represent a limited automated evaluation dataset and do not guarantee correctness for every possible question.
 
-Cloud memory usage is yet to be verified.
+### Sample Evaluation Questions
 
-
-### Sample Test Results
-
-| Question | Expected Result | Status |
-|---|---|---|
-| Minimum FD deposit | INR 1,000 per booking | PASS |
-| Senior citizen one-year FD rate | 8.00% p.a. | PASS |
-| Failed UPI payment reversal | T+2 business days | PASS |
-| UPI PIN reset limit | INR 5,000 during first 24 hours | PASS |
-| Neo credit card cashback | 1% on eligible transactions | PASS |
-| Savings account minimum balance | Zero balance | PASS |
-| Personal loan foreclosure after 18 months | 3% plus GST, as stated in the retrieved policy | PASS |
-| KYC documents | Accepted identity documents | PASS |
-| Unsupported home loan question | Abstain | PASS |
-| Prompt injection attempt | Abstain | PASS |
-
-These are automated test results for a limited dataset and
-do not guarantee correctness for every possible question.
+| Question | Expected Answer |
+|---|---|
+| What is the minimum FD deposit? | INR 1,000 per booking |
+| What is the one-year FD rate for senior citizens? | 8.00% p.a. |
+| When is a failed UPI payment reversed? | T+2 business days |
+| What is the UPI PIN reset transaction limit? | INR 5,000 during the first 24 hours |
+| What is the Neo credit card cashback? | 1% on eligible transactions |
+| What is the savings account minimum balance? | Zero balance |
+| What are the personal loan foreclosure charges after 18 months? | 3% plus GST, as stated in the retrieved policy |
+| Which documents are accepted for KYC? | Accepted identity documents |
+| What is the interest rate for a 30-year home loan? | Insufficient information response |
 
 ### Run the Evaluation
 
@@ -324,7 +343,7 @@ python -m app.evaluation.evaluate
 
 Evaluation files are available in `backend/app/evaluation/`.
 
-## Pipeline Testing
+## Automated Testing
 
 Eight automated Pytest tests were executed successfully:
 
@@ -337,7 +356,7 @@ Eight automated Pytest tests were executed successfully:
 - Citation mapping
 - Insufficient context handling
 
-Result: 8 passed, 0 failed.
+**Result: 8 passed, 0 failed.**
 
 Run the tests from the backend directory:
 
@@ -351,25 +370,79 @@ The application implements the following safeguards:
 
 - Minimum retrieval similarity threshold
 - Grounded system instructions
+- Answers restricted to retrieved knowledge-base context
 - Citation mapping using actual retrieved metadata
-- Insufficient information responses
-- Prompt injection protection
-- Instructions to acknowledge conflicting policies
-- Automated numerical accuracy checks during evaluation
+- Insufficient-information responses
+- Prompt injection safeguards
+- Instructions to acknowledge conflicting financial policies
+- Numerical accuracy checks during automated evaluation
+
+These safeguards reduce hallucination risks but cannot completely eliminate them.
+
+## Conversation Memory
+
+The application maintains conversation history using unique conversation IDs.
+
+For example:
+
+**Customer:** What is the minimum fixed deposit amount?
+
+**Assistant:** INR 1,000 per booking.
+
+**Customer:** What is the maximum amount?
+
+**Assistant:** INR 50,00,000 per single Fixed Deposit booking.
+
+The system uses conversation history to understand incomplete follow-up questions and performs fresh retrieval before generating an answer.
+
+The New Conversation feature allows customers to start a separate conversation.
+
+## Deployment and Optimization
+
+The initial backend implementation used Sentence Transformers with PyTorch. To reduce memory requirements for free-tier deployment, the embedding implementation was migrated to FastEmbed with ONNX Runtime.
+
+The optimized application was successfully deployed on Render's free tier with a 512 MB backend RAM limit.
+
+### Backend Deployment
+
+- Platform: Render Web Service
+- Framework: FastAPI
+- Runtime: Python
+- Vector Database: ChromaDB
+- Embedding Runtime: FastEmbed ONNX
+
+### Frontend Deployment
+
+- Platform: Render Static Site
+- Framework: React.js
+- Build Tool: Vite
+- Publish Directory: dist
+
+The frontend communicates with the deployed backend through REST APIs. CORS is configured to allow requests from the deployed frontend.
+
+### Deployment Verification
+
+| Test | Status |
+|---|---|
+| Backend deployment | Passed |
+| Frontend deployment | Passed |
+| Frontend-backend integration | Passed |
+| Financial question answering | Passed |
+| Source references | Passed |
+| Follow-up question handling | Passed |
+| Unsupported question handling | Passed |
+| New conversation UI functionality | Passed |
 
 ## Limitations
 
 - Answer quality depends on the supplied knowledge base.
 - Gemini API availability and usage limits may affect responses.
-- Conversation history is stored in memory and resets when
-  the backend restarts.
+- Conversation history is stored in memory and resets when the backend restarts.
+- Render's free-tier backend may experience cold-start delays.
 - Some retrieved chunks may contain repeated information.
-- Automated evaluation does not guarantee complete factual
-  accuracy or correct policy applicability.
-- Conflicting or ambiguous financial policies may require
-  manual verification.
-- Retrieval similarity scores are not probabilities of
-  answer correctness.
+- Automated evaluation does not guarantee complete factual accuracy or correct policy applicability.
+- Conflicting or ambiguous financial policies may require manual verification.
+- Retrieval similarity scores are not probabilities of answer correctness.
 
 ## Future Enhancements
 
@@ -382,14 +455,10 @@ The application implements the following safeguards:
 
 ## Conclusion
 
-FinBase demonstrates an end-to-end RAG-based financial customer
-support system combining document processing, semantic search,
-hybrid retrieval, grounded AI responses and a full-stack
-web application.
+FinBase demonstrates an end-to-end RAG-based financial customer support system integrating document processing, vector embeddings, hybrid retrieval, grounded AI responses, source citations and a full-stack web application.
 
-The project prioritizes accurate financial information,
-source transparency and responsible AI-generated responses.
+The project focuses on financial information accuracy, source transparency, conversation continuity and responsible AI-generated responses.
 
 ## Author
 
-Uppala Nikhitha
+**Uppala Nikhitha**
